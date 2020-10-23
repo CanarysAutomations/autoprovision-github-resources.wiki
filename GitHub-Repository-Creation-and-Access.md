@@ -1,5 +1,3 @@
-# GitHub Repository Creation and Access
-
 ## How it works
 The script sends four requests to separate GitHub's api endpoints to create the respective Repository , provide access to the said repository to teams and create a project and project columns.
 
