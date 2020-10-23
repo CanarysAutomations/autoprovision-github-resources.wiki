@@ -12,3 +12,4 @@ A series of powershell scripts to help interact with github's repositories and o
 - Admin access to the organization for creating the repositories
 - Excel File with Team Names, repositories and permissions. 
 - GitHub PAT Token must be authorized to access the required organization
+- Existing teams in the organization will only be considered
