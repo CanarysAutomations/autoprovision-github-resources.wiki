@@ -1,6 +1,6 @@
 ### Overview
 
-Using this script bulk repository access can be given to the respective teams. With an Excel file as Input, the permissions are granted to the teams.
+Using this tool bulk repository access can be given to the respective teams. With an Excel file as Input, the permissions are granted to the teams.
 
 #### Sample Excel File
 
@@ -15,6 +15,6 @@ Using this script bulk repository access can be given to the respective teams. W
 
 #### Run With cmd
 
-Download the exe and run it, specify the required inputs 
+Download the exe [from here](https://github.com/CanarysAutomations/autocreate-github-resources/releases). Extract the exe from git-autocreate.rar and Team-access.exe. Provide the required inputs 
 
 ![img](./images/cli-window.png)
