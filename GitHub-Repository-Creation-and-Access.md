@@ -1,15 +1,18 @@
 ## How it works
-The script sends four requests to separate GitHub's api endpoints to create the respective Repository , provide access to the said repository to teams and create a project and project columns.
+
+The tool sends four requests to separate GitHub's api endpoints to create the respective Repository , provide access to the said repository to teams and create a project and project columns.
 
 ## Required Inputs
-GitHub Team Names for providing repository access
-Repository Name and description to be given
-Repository Permissions to be given
-Organization Name and GitHub PAT
-Project name to be added to the repository and the project column names
+
+- GitHub Team Names for providing repository access
+- Repository Name and description to be given
+- Repository Permissions to be given
+- Organization Name and GitHub PAT
+- Project name to be added to the repository and the project column names
 
 ## Run With cmd
-Download the exe and run it in cmd. Provide the required inputs. The Team Names and the Project Column Names are array inputs and must given in the following format
+
+Download the exe [from here](https://github.com/CanarysAutomations/autocreate-github-resources/releases). Extract the exe's from git-autocreate.rar and run the git-create.exe from cmd. Provide the required inputs. The Team Names and the Project Column Names are array inputs and must given in the following format
 
 Eg. Team 1,Team_2,Team-3 Eg. ToDo,Doing,Done
 
