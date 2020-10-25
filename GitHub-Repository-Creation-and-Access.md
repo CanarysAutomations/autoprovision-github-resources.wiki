@@ -10,20 +10,21 @@ The tool sends four requests to separate GitHub's api endpoints to create the re
 - Organization Name and GitHub PAT
 - Project name to be added to the repository and the project column names
 
-## Run With cmd
+## Run with cmd
 
 Download the exe [from here](https://github.com/CanarysAutomations/autocreate-github-resources/releases). Extract the exe's from git-autocreate.rar and run the git-create.exe from cmd. Provide the required inputs. The Team Names and the Project Column Names are array inputs and must given in the following format
 
-Eg. Team 1,Team_2,Team-3 Eg. ToDo,Doing,Done
+Ex. Team 1, Team_2, Team-3 <br/>
+Ex. ToDo, Doing, Done
 
 ![img](./images/git-create-window.png)
 
-#### Project Columns
+### Project Columns
 
-By default ToDo, InProgress and Done columns will be added to the project if no parameters are given when executing the script. The Column names can be changed by adding new column names in Columns Parameter
+By default **ToDo**, **In Progres**s and **Done** columns will be added to the project if no parameters are given when executing the script. The Column names can be changed by adding new column names in Columns Parameter.
 
 ### Note
 
 - Only one repository permission parameter is accepted. Another script can be used to vary the permissions
-- The Project Columns Will be added with no automation enabled.
+- The Project Columns Will be added with no automation enabled
 
