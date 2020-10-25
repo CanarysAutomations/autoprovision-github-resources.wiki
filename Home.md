@@ -1,11 +1,16 @@
 # Auto-Create GitHub Resources
 
-A series of powershell scripts to help interact with github's repositories and organizations. With few inputs, the scripts will help to create a repository, provide access to those repositories to teams and create projects for those repositories. For ease of execution, the scripts have been converted to exe files which will be available with each release
+A collection of tools to communicate with the repositories and organisations of GitHub. The tools can help with few inputs to
+- create a repository
+- Giving teams access to such repositories
+- create projects for those repositories
+
+With each release, the two exe files, one for bulk access to teams and auto build GitHub resources, will be available.
 
 ## Prerequisites
 
-- Existing teams in the organization will only be considered
+- only existing teams in the organization will be considered
 - Admin access to the organization for creating the repositories
-- Excel File with Team Names, repositories and permissions. 
+- Excel File with Team Names, repositories and permissions
 - GitHub PAT Token must be authorized to access the required organization
 
