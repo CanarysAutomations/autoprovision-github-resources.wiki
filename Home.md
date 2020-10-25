@@ -14,3 +14,6 @@ With each release, the two exe files, one for bulk access to teams and auto buil
 - Excel File with Team Names, repositories and permissions
 - GitHub PAT Token must be authorized to access the required organization
 
+### Usage
+
+[GitHub Repository Creation and Access](./GitHub Repository Creation and Access)
