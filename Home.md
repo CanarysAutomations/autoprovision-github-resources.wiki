@@ -16,4 +16,5 @@ With each release, the two exe files, one for bulk access to teams and auto buil
 
 ### Usage
 
-[GitHub Repository Creation and Access](./GitHub Repository Creation and Access)
+[GitHub Repository Creation and Access](https://github.com/CanarysAutomations/autocreate-github-resources/wiki/GitHub-Repository-Creation-and-Access)
+[GitHub Teams Repository Access](https://github.com/CanarysAutomations/autocreate-github-resources/wiki/GitHub-Teams-Repository-Access)
