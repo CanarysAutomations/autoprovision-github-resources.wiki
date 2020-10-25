@@ -12,7 +12,7 @@ The tool sends four requests to separate GitHub's api endpoints to create the re
 
 ## Run with cmd
 
-Download the exe [from here](https://github.com/CanarysAutomations/autocreate-github-resources/releases). Extract the exe's from git-autocreate.rar and run the git-create.exe from cmd. Provide the required inputs. The Team Names and the Project Column Names are array inputs and must given in the following format
+Download the exe [from here](https://github.com/CanarysAutomations/autocreate-github-resources/releases). Extract the exe's from **git-autocreate.rar** and run the **git-create.exe** from cmd. Provide the required inputs. The Team Names and the Project Column Names are array inputs and must given in the following format
 
 Ex. Team 1, Team_2, Team-3 <br/>
 Ex. ToDo, Doing, Done
@@ -21,7 +21,7 @@ Ex. ToDo, Doing, Done
 
 ### Project Columns
 
-By default **ToDo**, **In Progres**s and **Done** columns will be added to the project if no parameters are given when executing the script. The Column names can be changed by adding new column names in Columns Parameter.
+By default **ToDo**, **In Progress** and **Done** columns will be added to the project if no parameters are given when executing the script. The Column names can be changed by adding new column names in Columns Parameter.
 
 ### Note
 
