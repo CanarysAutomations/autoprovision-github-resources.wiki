@@ -1,18 +1,18 @@
-# Auto-Create GitHub Resources
+# Autoprovision ⚙ GitHub Resources
 
-The tool will communicate with the repositories and organisations of GitHub. The tool with the help of few inputs will  
+The tool will communicate with the repositories and organzations of GitHub. The [exe](https://github.com/CanarysAutomations/autocreate-github-resources/releases) file will be available for auto provision of GitHub resources with each release. This tool is intended to restrict manual labour as much as possible. The tool with the help of few inputs will  
 
-- create a repository
-- Giving teams access to such repositories
-- create projects for those repositories
+- **Create a repository**- An empty repository will be created
 
-With each release, the exe file to auto build GitHub resources, will be available.
+- **Repository Access**- The teams will be given access to the created repository based on the excel file input
+
+- **Project**- An empty project will be created for the repository with a pre-configured **Basic Kanban** template with columns for **To Do**, **In progress**, and **Done**
 
 ## Prerequisites
 
-- only existing teams in the organization will be considered
+- Only current organisational teams will be considered
 - Admin access to the organization for creating the repositories
-- Excel File with Team Names, repositories and permissions
+- Excel File with Team Names and permissions
 - GitHub PAT Token must be authorized to access the required organization
 
 ### Usage
