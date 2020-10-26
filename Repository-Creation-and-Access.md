@@ -22,8 +22,9 @@ Download the exe [from here](https://github.com/CanarysAutomations/autocreate-gi
 
 ![img](./images/git-create-window.png)
 
-### Project Columns
+### Outputs
 
-A Basic Kanban board will be created for the repository when the project columns input is specified. Any automation will have to be enabled manually.
+- New Repository is created and access to teams with respective permissions is given based on the excel input file.
+- Project with a basic Kanban board will be created for the repository when the project columns input is specified. Any automation will have to be enabled manually.
 
 
