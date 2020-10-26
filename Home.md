@@ -1,11 +1,12 @@
 # Auto-Create GitHub Resources
 
-A collection of tools to communicate with the repositories and organisations of GitHub. The tools can help with few inputs to
+The tool will communicate with the repositories and organisations of GitHub. The tool with the help of few inputs will  
+
 - create a repository
 - Giving teams access to such repositories
 - create projects for those repositories
 
-With each release, the two exe files, one for bulk access to teams and auto build GitHub resources, will be available.
+With each release, the exe file to auto build GitHub resources, will be available.
 
 ## Prerequisites
 
@@ -17,4 +18,4 @@ With each release, the two exe files, one for bulk access to teams and auto buil
 ### Usage
 
 - [GitHub Repository Creation and Access](https://github.com/CanarysAutomations/autocreate-github-resources/wiki/GitHub-Repository-Creation-and-Access)
-- [GitHub Teams Repository Access](https://github.com/CanarysAutomations/autocreate-github-resources/wiki/GitHub-Teams-Repository-Access)
+
