@@ -24,7 +24,7 @@ Download the exe [from here](https://github.com/CanarysAutomations/autocreate-gi
 
 ### Outputs
 
-- New Repository is created and access to teams with respective permissions is given based on the excel input file.
-- Project with a basic Kanban board will be created for the repository when the project columns input is specified. Any automation will have to be enabled manually.
+- The new repository is created and the excel input file provides access to teams with appropriate permissions
+- When the project columns input is specified, project with a **Basic Kanban** template will be created for the repository. Any automation must be manually enabled
 
 
