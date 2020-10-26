@@ -17,5 +17,5 @@ The tool will communicate with the repositories and organzations of GitHub. The 
 
 ### Usage
 
-- [GitHub Repository Creation and Access](https://github.com/CanarysAutomations/autocreate-github-resources/wiki/GitHub-Repository-Creation-and-Access)
+- [Repository Creation and Access](https://github.com/CanarysAutomations/autocreate-github-resources/wiki/Repository-Creation-and-Access)
 
