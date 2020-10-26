@@ -16,7 +16,7 @@ Create an excel file listing the teams and the access levels to be established f
 
 ![img](./images/excel-window.png)
 
-## Run with cmd
+## Run with command line
 
 Download the exe [from here](https://github.com/CanarysAutomations/autocreate-github-resources/releases). Extract the exe from **git-autocreate.rar** and run the **git-create.exe** from cmd. Provide the required inputs. 
 
