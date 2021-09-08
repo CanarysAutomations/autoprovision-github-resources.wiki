@@ -1,6 +1,6 @@
 ## How it works
 
-To create the respective repository, the tool sends 4 requests to separate GitHub api endpoints, Provide teams with access to the said repository and create project and project columns. The information on teams and team permissions is extracted from a pre-written excel file.
+To create the respective repository, the tool sends 4 requests to separate GitHub api endpoints, Provide teams with access to the said repository and create project and project columns. The information on teams and team permissions is extracted from a pre-written csv file.
 
 ## Required Inputs
 
@@ -8,7 +8,7 @@ To create the respective repository, the tool sends 4 requests to separate GitHu
 - Name of the repository and description to be given
 - Organization Name and GitHub PAT
 - Name of the project to be added to the repository and column names of the project
-- Excel file for Team names and permissions mapped to each of the teams
+- CSV file for Team names and permissions mapped to each of the teams
 
 ## Excel Source
 
