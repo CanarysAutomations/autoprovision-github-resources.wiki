@@ -7,8 +7,11 @@ To create the respective repository, the tool sends requests to GitHub api endpo
 - Team Names for providing repository access
 - Name of the repository and description to be given
 - Organization Name and GitHub PAT
-- Name of the project to be added to the repository and column names of the project
 - CSV file for Team names and permissions mapped to each of the teams
+
+## Project Creation
+
+- Name of the project to be added to the repository and column names of the project. This input is not mandatory, even without specifying the input the script will execute
 
 ## CSV Source
 
@@ -45,6 +48,6 @@ python git_autocreate.py --Token token --Organization orgname -Visibility repovi
 ### Outputs
 
 - The new repository is created and the csv input file provides access to teams with appropriate permissions
-- When the project columns input is specified, project with a **Basic Kanban** template will be created for the repository. Any automation must be manually enabled
+- When the project columns input is specified, project with the specified column names will be created for the repository. Any automation must be manually enabled
 
 
