@@ -6,7 +6,7 @@ The tool will communicate with the repositories and organizations apis of GitHub
 
 - **Repository Access**- The teams will be given access to the created repository based on the excel file input
 
-- **Project**- An empty project will be created for the repository with a pre-configured **Basic Kanban** template with columns for **To Do**, **In progress**, and **Done**
+- **Project**- A project will be created for the repository with the specified column names. Project Input is not Mandatory
 
 ## Prerequisites
 
