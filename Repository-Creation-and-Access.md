@@ -1,6 +1,6 @@
 ## How it works
 
-To create the respective repository, the tool sends 4 requests to separate GitHub api endpoints, Provide teams with access to the said repository and create project and project columns. The information on teams and team permissions is extracted from a pre-written csv file.
+To create the respective repository, the tool sends requests to GitHub api endpoints, Provide teams with access to the created repository and create project and project columns when specified. The information on teams and team permissions is extracted from a pre-written csv file.
 
 ## Required Inputs
 
@@ -10,21 +10,37 @@ To create the respective repository, the tool sends 4 requests to separate GitHu
 - Name of the project to be added to the repository and column names of the project
 - CSV file for Team names and permissions mapped to each of the teams
 
-## Excel Source
+## CSV Source
 
-Create an excel file listing the teams and the access levels to be established for the repository to allow multiple team access with different permissions. The tool will search for this excel file and give the listed teams access to the repository. Check below for the sample.
+Create an csv file listing the teams and the access levels to be established for the repository to allow multiple team access with different permissions. The tool will search for this excel file and give the listed teams access to the repository. Check below for the sample.
 
-![img](./images/excel-window.png)
+![img](./images/csv-window.png)
 
 ## Run with command line
 
-Download the exe [from here](https://github.com/CanarysAutomations/autocreate-github-resources/releases). Extract the exe from **git-autocreate.rar** and run the **git-create.exe** from cmd. Provide the required inputs. 
+Clone the repository and run the below commands. 
+
+- Install the required modules 
+
+```
+pip install -r requirements.txt
+
+```
+
+- Run the autocreate script with the following command
+
+```
+python git_autocreate.py
+
+```
+- Provide the required inputs. 
+
 
 ![img](./images/git-create-window.png)
 
 ### Outputs
 
-- The new repository is created and the excel input file provides access to teams with appropriate permissions
+- The new repository is created and the csv input file provides access to teams with appropriate permissions
 - When the project columns input is specified, project with a **Basic Kanban** template will be created for the repository. Any automation must be manually enabled
 
 
