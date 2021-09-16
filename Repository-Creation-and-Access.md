@@ -42,7 +42,7 @@ python git_autocreate.py
 ```
 python git_autocreate.py -t token -o orgname -v repovisibility -r reponame -f "./team_permissions.csv" -d "repo description" -p projectname -c "column1,column2,column3"
 
-python git_autocreate.py --Token token --Organization orgname -Visibility repovisibility --Repository reponame --File "./team_permissions.csv" --Description "repo description" --Project projectname --Columns "column1,column2,column3"
+python git_autocreate.py --Token token --Organization orgname --Visibility repovisibility --Repository reponame --File "./team_permissions.csv" --Description "repo description" --Project projectname --Columns "column1,column2,column3"
 ```
 
 ### Outputs
