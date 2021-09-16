@@ -1,6 +1,6 @@
 # Autoprovision ⚙ GitHub Resources
 
-The tool will communicate with the repositories and organzations of GitHub. The [exe](https://github.com/CanarysAutomations/autocreate-github-resources/releases) will be available to auto provision GitHub resources with each release. This tool is intended to restrict manual labour as much as possible. The tool with the help of few inputs will  
+The tool will communicate with the repositories and organizations apis of GitHub. This tool is intended to restrict manual labour as much as possible. The tool with the help of few inputs will  
 
 - **Create a repository**- An empty repository will be created
 
@@ -12,8 +12,9 @@ The tool will communicate with the repositories and organzations of GitHub. The 
 
 - Only current organisational teams will be considered
 - Admin access to the organization for creating the repositories
-- Excel File with Team Names and permissions
+- CSV File with Team Names and permissions
 - GitHub PAT Token must be authorized to access the required organization
+- python 3.9 should be installed
 
 ### Usage
 
