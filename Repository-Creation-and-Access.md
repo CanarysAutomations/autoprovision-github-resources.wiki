@@ -30,12 +30,12 @@ pip install -r requirements.txt
 ```
 - Run the autocreate script with the following command and give the required inputs
 
-```
-python git_autocreate.py
-```
+  ```
+  python git_autocreate.py
+  ```
 - Provide the required inputs. 
 
-![img](./images/git-create-window.png)
+  ![img](./images/git-create-window.png)
 
 - Run the autocreate script with the following command all in a single line
 
