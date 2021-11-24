@@ -25,9 +25,9 @@ Clone the repository and run the below commands.
 
 - Install the required modules 
 
-```
-pip install -r requirements.txt
-```
+  ```
+  pip install -r requirements.txt
+  ```
 - Run the autocreate script with the following command and give the required inputs
 
   ```
@@ -39,11 +39,11 @@ pip install -r requirements.txt
 
 - Run the autocreate script with the following command all in a single line
 
-```
-python git_autocreate.py -t token -o orgname -v repovisibility -r reponame -f "./team_permissions.csv" -d "repo description" -p projectname -c "column1,column2,column3"
+   ```
+   python git_autocreate.py -t token -o orgname -v repovisibility -r reponame -f "./team_permissions.csv" -d "repo description" -p projectname -c "column1,column2,column3"
 
-python git_autocreate.py --Token token --Organization orgname --Visibility repovisibility --Repository reponame --File "./team_permissions.csv" --Description "repo description" --Project projectname --Columns "column1,column2,column3"
-```
+   python git_autocreate.py --Token token --Organization orgname --Visibility repovisibility --Repository reponame --File "./team_permissions.csv" -- Description "repo description" --Project projectname --Columns "column1,column2,column3"
+   ```
 
 ### Outputs
 
